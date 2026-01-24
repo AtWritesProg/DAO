@@ -12,12 +12,7 @@ import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
  * @notice ERC-20 wrapped token on Chain B (Polygon Amoy)
  * @dev Only BridgeB contract can mint/burn tokens
  */
-abstract contract WrappedToken is
-    ERC20,
-    ERC20Burnable,
-    Pausable,
-    AccessControl
-{
+contract WrappedToken is ERC20, ERC20Burnable, Pausable, AccessControl {
     // ==================== Roles ==========================
 
     /// @notice Role identifier for minting tokens

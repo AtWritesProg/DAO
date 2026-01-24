@@ -22,7 +22,7 @@ interface IWrappedToken {
  * @dev Implements Lock & Mint bridge pattern with signature verification
  */
 
-abstract contract BridgeB is ReentrancyGuard, Pausable, Ownable {
+contract BridgeB is ReentrancyGuard, Pausable, Ownable {
     using ECDSA for bytes32;
     using MessageHashUtils for bytes32;
 

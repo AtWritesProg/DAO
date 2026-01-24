@@ -15,7 +15,7 @@ import "@openzeppelin/contracts/utils/cryptography/MessageHashUtils.sol";
  * @notice Chain A bridge contract for locking tokens and unlocking them after burn proof
  * @dev Implements token Locking and Mint bridge pattern with replay protection
  */
-abstract contract BridgeA is ReentrancyGuard, Pausable, Ownable {
+contract BridgeA is ReentrancyGuard, Pausable, Ownable {
     using SafeERC20 for IERC20;
     using ECDSA for bytes32;
     using MessageHashUtils for bytes32;

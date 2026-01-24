@@ -1,0 +1,36 @@
+{
+  "name": "cross-chain-bridge-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "relayer": "tsx scripts/relayer.ts",
+    "relayer-tx": "tsx scripts/relayer-by-tx.ts",
+    "relayer-unlock": "tsx scripts/relayer-unlock.ts",
+    "relayer-auto": "tsx scripts/relayer-auto.ts"
+  },
+  "dependencies": {
+    "next": "14.0.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "ethers": "^6.9.0",
+    "wagmi": "^2.5.0",
+    "@tanstack/react-query": "^5.17.0",
+    "viem": "^2.7.0",
+    "@rainbow-me/rainbowkit": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "@types/react": "^18.2.46",
+    "@types/react-dom": "^18.2.18",
+    "typescript": "^5.3.3",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.4.0",
+    "tsx": "^4.7.0",
+    "dotenv": "^16.3.1"
+  }
+}
